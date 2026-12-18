@@ -70,3 +70,24 @@
   const days = Math.ceil((target - Date.now()) / 86400000);
   ['#dday', '#dday2'].forEach(id => { const el = $(id); if (el) el.textContent = days > 0 ? days.toLocaleString('ko-KR') : '80'; });
 })();
+
+/* 라이트박스: .zoom 버튼을 누르면 크게 보기 (3차 보강) */
+(() => {
+  const btns = Array.from(document.querySelectorAll('.zoom'));
+  if (!btns.length) return;
+  let lb = null, idx = 0;
+  const cap = b => { const f = b.closest('figure'); const c = f && f.querySelector('figcaption'); return c ? c.textContent.replace(/\s+/g, ' ').trim() : b.querySelector('img').alt; };
+  const show = i => { idx = (i + btns.length) % btns.length; const im = btns[idx].querySelector('img'); lb.querySelector('img').src = im.currentSrc || im.src; lb.querySelector('img').alt = im.alt; lb.querySelector('p').textContent = cap(btns[idx]); };
+  const close = () => { if (!lb) return; lb.remove(); lb = null; document.body.style.overflow = ''; btns[idx].focus(); };
+  const open = i => {
+    lb = document.createElement('div'); lb.className = 'lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', '사진 크게 보기');
+    lb.innerHTML = '<button class="x" aria-label="닫기">✕</button><button class="pv" aria-label="이전 사진">‹</button><img alt=""><p></p><button class="nx" aria-label="다음 사진">›</button>';
+    document.body.appendChild(lb); document.body.style.overflow = 'hidden'; show(i);
+    requestAnimationFrame(() => lb.classList.add('on'));
+    lb.querySelector('.x').onclick = close; lb.querySelector('.pv').onclick = () => show(idx - 1); lb.querySelector('.nx').onclick = () => show(idx + 1);
+    lb.addEventListener('click', e => { if (e.target === lb) close(); });
+    lb.querySelector('.x').focus();
+  };
+  btns.forEach((b, i) => b.addEventListener('click', () => open(i)));
+  addEventListener('keydown', e => { if (!lb) return; if (e.key === 'Escape') close(); if (e.key === 'ArrowRight') show(idx + 1); if (e.key === 'ArrowLeft') show(idx - 1); });
+})();

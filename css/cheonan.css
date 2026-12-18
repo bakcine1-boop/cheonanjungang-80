@@ -308,3 +308,68 @@ ol,ul{list-style:none}
 @media (max-width:720px){.ch-photos{grid-column:auto}}
 /* 2차 검수: 제목 글꼴 송명(Song Myung, 단일 굵기). 가짜 굵게 방지 */
 html{font-synthesis-weight:none}
+
+/* ── 3차 보강: 수양관·찬양·교단·라이트박스 ── */
+.gi{margin:0}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;overflow:hidden}
+.zoom img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .5s}
+.zoom:hover img{transform:scale(1.035)}
+.zoom:focus-visible{outline:2px solid var(--lamp);outline-offset:3px}
+.gi figcaption{font-size:12.5px;line-height:1.5;margin-top:10px;color:var(--mute)}
+.gi figcaption b{display:block;font-family:var(--serif);font-size:17px;font-weight:700;color:var(--text);margin-bottom:1px}
+.ink .gi figcaption,.night .gi figcaption{color:#8C919B}
+.ink .gi figcaption b,.night .gi figcaption b{color:#ECEAE4}
+.tag{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--crimson);margin-bottom:10px}
+.night .tag,.ink .tag{color:var(--lamp)}
+
+.retreat .strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(var(--pad),calc((100vw - var(--w))/2 + var(--pad))) 18px;scrollbar-width:thin;scrollbar-color:#454a55 transparent;scroll-padding-inline:max(var(--pad),calc((100vw - var(--w))/2 + var(--pad)))}
+.retreat .strip .gi{flex:0 0 clamp(270px,34vw,470px);scroll-snap-align:start}
+.retreat .strip .zoom{aspect-ratio:3/2}
+.retreat .src{margin-top:18px}
+
+.choir-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 18px}
+.choir-grid .gi .zoom{aspect-ratio:4/3}
+.choir-grid .gi.wide{grid-column:span 2}
+.choir-grid .gi.wide .zoom{aspect-ratio:2.75/1}
+.anthem{display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:center;margin-top:64px;padding-top:44px;border-top:1px solid rgba(255,255,255,.1)}
+.anthem .zoom{background:#fff;padding:10px;aspect-ratio:5/8}
+.anthem .zoom img{object-fit:contain}
+.anthem h3{font-family:var(--serif);font-size:clamp(24px,2.6vw,32px);font-weight:600;line-height:1.35;margin-bottom:14px}
+.anthem p{color:var(--mute-l);max-width:640px}
+
+.denom{margin-top:56px;padding:30px 34px;border:1px solid rgba(240,198,119,.35);background:rgba(240,198,119,.05)}
+.denom-main{font-family:var(--serif);font-size:clamp(22px,2.4vw,28px);margin-bottom:16px}
+.denom-main b{color:var(--lamp);font-weight:700}
+.denom ul{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.denom li{font-size:14px;line-height:1.65;color:var(--mute-l)}
+.denom li b{display:block;color:#ECEAE4;font-size:14.5px;margin-bottom:4px}
+
+.serve-c{display:grid;grid-template-columns:1.25fr 1fr;gap:34px;margin-top:56px;align-items:start}
+.serve-c .map .zoom{background:#fff;aspect-ratio:1200/848;border:1px solid var(--line)}
+.serve-c .map .zoom img{object-fit:contain}
+.nextgen{display:grid;gap:18px}
+.nextgen .zoom{aspect-ratio:810/316}
+
+.sketch{max-width:520px;margin:56px auto 0;text-align:center}
+.sketch img{width:100%;mix-blend-mode:multiply}
+.sketch figcaption{font-size:12.5px;color:var(--mute);margin-top:8px}
+
+.lb{position:fixed;inset:0;z-index:90;background:rgba(8,11,17,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 20px 28px;opacity:0;transition:opacity .3s}
+.lb.on{opacity:1}
+.lb img{max-width:min(1400px,100%);max-height:calc(100vh - 150px);object-fit:contain;background:#fff1}
+.lb p{color:#D9DCE2;font-size:14px;margin-top:14px;text-align:center;max-width:760px}
+.lb button{position:absolute;color:#fff;background:none;border:1px solid rgba(255,255,255,.3);width:46px;height:46px;border-radius:50%;font-size:20px;cursor:pointer}
+.lb .x{top:16px;right:16px}.lb .pv{left:16px;top:50%}.lb .nx{right:16px;top:50%}
+
+@media (max-width:1100px){.choir-grid{grid-template-columns:repeat(2,1fr)}.denom ul{grid-template-columns:1fr}}
+@media (max-width:720px){
+  .choir-grid{grid-template-columns:1fr 1fr;gap:14px 12px}
+  .choir-grid .gi.wide{grid-column:span 2}.choir-grid .gi.wide .zoom{aspect-ratio:16/9;height:auto}
+  .gi figcaption b{font-size:15px}
+  .anthem{grid-template-columns:120px 1fr;gap:20px}
+  .denom{padding:22px 20px}
+  .serve-c{grid-template-columns:1fr}
+  .lb .pv,.lb .nx{top:auto;bottom:20px}
+}
+
+.anthem p b{color:var(--lamp);font-weight:600}
