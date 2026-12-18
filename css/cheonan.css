@@ -6,7 +6,7 @@
   --paper:#F4F0E8; --paper2:#EAE4D8; --line:#D8D0C1;
   --text:#22252B; --mute:#6B6A66; --mute-l:#A9ADB6;
   --crimson:#A61E2F; --crimson-l:#C9475A; --lamp:#F0C677; --lamp-d:#B98A3A;
-  --serif:'Noto Serif KR',serif; --sans:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;
+  --serif:'Song Myung','Nanum Myeongjo',serif; --sans:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;
   --w:1180px; --pad:clamp(20px,5vw,56px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -30,7 +30,7 @@ ol,ul{list-style:none}
 .mark i:nth-child(n+9){grid-column:auto}
 .nav.solid .mark i{background:var(--crimson)}
 .wordmark{font-family:var(--serif);font-weight:600;font-size:17px;letter-spacing:-.01em;display:flex;flex-direction:column;line-height:1.2}
-.wordmark em{font-style:normal;font-family:var(--sans);font-weight:500;font-size:11px;letter-spacing:.08em;opacity:.7}
+.wordmark em{font-style:normal;font-family:var(--sans);font-weight:500;font-size:12px;letter-spacing:.08em;opacity:.7}
 .nav ul{display:flex;gap:26px;font-size:14px;font-weight:500}
 .nav ul a{opacity:.72;transition:opacity .2s;position:relative;padding:6px 0}
 .nav ul a:hover,.nav ul a.on{opacity:1}
@@ -87,8 +87,8 @@ ol,ul{list-style:none}
 .hero-meta dt{font-size:12px;letter-spacing:.12em;color:rgba(255,255,255,.5);margin-bottom:4px}
 .hero-meta dd{font-family:var(--serif);font-size:clamp(20px,2.2vw,26px);font-weight:600}
 .hero-meta dd b{color:var(--lamp)}
-.hero-meta small{display:block;font-family:var(--sans);font-size:11px;font-weight:400;color:rgba(255,255,255,.45);margin-top:2px}
-.hero-cap{position:absolute;right:var(--pad);bottom:26px;z-index:2;font-size:11px;color:rgba(255,255,255,.42)}
+.hero-meta small{display:block;font-family:var(--sans);font-size:12px;font-weight:400;color:rgba(255,255,255,.45);margin-top:2px}
+.hero-cap{position:absolute;right:var(--pad);bottom:26px;z-index:2;font-size:12px;color:rgba(255,255,255,.42)}
 .scroll{position:absolute;left:50%;bottom:22px;z-index:2;width:1px;height:46px;overflow:hidden;font-size:0}
 .scroll::after{content:"";position:absolute;left:0;top:-46px;width:1px;height:46px;background:var(--lamp);animation:drip 2.4s ease-in-out infinite}
 @keyframes drip{to{top:46px}}
@@ -121,6 +121,7 @@ ol,ul{list-style:none}
 .ch-fig.eleven::before{content:"";position:absolute;top:26px;left:28px;right:28px;height:9px;background:radial-gradient(circle,var(--lamp) 3.5px,transparent 4px) 0 0/calc(100% / 11) 9px repeat-x;opacity:.9}
 .ch-fig.rule b{font-size:64px}
 .ch-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:sepia(.15) saturate(.85)}
+.ch-photo.small{max-width:350px}
 .ch-photo.small img{aspect-ratio:5/4;object-position:30% 30%}
 .ch-photo figcaption,.pf figcaption{font-size:12px;color:var(--mute-l);margin-top:10px;line-height:1.5}
 
@@ -133,6 +134,10 @@ ol,ul{list-style:none}
 .pf.wide img{aspect-ratio:16/9}
 .pf figcaption{color:var(--mute)}
 .pf figcaption b{color:var(--crimson);margin-right:6px}
+.spaces{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px;padding-top:40px;border-top:1px solid var(--line)}
+.spaces img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.9)}
+.spaces figcaption{font-size:12.5px;color:var(--mute);margin-top:10px;line-height:1.5}
+.spaces figcaption b{display:block;font-family:var(--serif);font-size:18px;color:var(--text);font-weight:700;margin-bottom:2px}
 .pnums{display:grid;grid-template-columns:1fr 1fr;gap:18px 26px;align-content:start;border-top:2px solid var(--ink);padding-top:22px}
 .pnums div b{display:block;font-family:var(--serif);font-size:clamp(20px,2.1vw,26px);font-weight:600;letter-spacing:-.02em}
 .pnums div b small{font-size:.6em;margin-left:2px}
@@ -228,7 +233,7 @@ ol,ul{list-style:none}
 .foot{background:var(--night);color:#9EA3AC;padding:64px 0 54px;font-size:13px;line-height:1.8;border-top:1px solid rgba(255,255,255,.06)}
 .foot p+p{margin-top:10px}
 .f-title{font-family:var(--serif);font-size:18px;color:#fff}
-.f-title span{font-family:var(--sans);font-size:11px;letter-spacing:.1em;border:1px solid var(--lamp);color:var(--lamp);padding:2px 8px;margin-left:8px;vertical-align:3px}
+.f-title span{font-family:var(--sans);font-size:12px;letter-spacing:.1em;border:1px solid var(--lamp);color:var(--lamp);padding:2px 8px;margin-left:8px;vertical-align:3px}
 .f-src{max-width:900px;color:#7F8590}
 .f-cts{color:var(--lamp)}
 
@@ -273,6 +278,7 @@ ol,ul{list-style:none}
   .ch-fig b{font-size:72px}
   .ch-fig.eleven{min-height:170px}
   .place-grid{grid-template-columns:1fr}
+  .spaces{grid-template-columns:1fr;gap:28px}
   .pf.tall{grid-row:auto}
   .pf.tall img{aspect-ratio:4/5}
   .pastors{grid-template-columns:1fr;border-top:0;border-left:1px solid rgba(255,255,255,.14);margin-left:4px}
@@ -294,3 +300,11 @@ ol,ul{list-style:none}
   .road li::before,.road li+li::before{left:-7px;top:4px}
   .dday-big{margin-top:40px}
 }
+
+/* 2차 검수: 이순 목사 사진 */
+.ch-photos{display:flex;flex-direction:column;gap:26px}
+.ch-photos .ch-photo img{height:auto}
+@media (max-width:1100px){.ch-photos{grid-column:2;max-width:480px}}
+@media (max-width:720px){.ch-photos{grid-column:auto}}
+/* 2차 검수: 제목 글꼴 송명(Song Myung, 단일 굵기). 가짜 굵게 방지 */
+html{font-synthesis-weight:none}
