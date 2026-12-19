@@ -6,7 +6,7 @@
   --paper:#F4F0E8; --paper2:#EAE4D8; --line:#D8D0C1;
   --text:#22252B; --mute:#6B6A66; --mute-l:#A9ADB6;
   --crimson:#A61E2F; --crimson-l:#C9475A; --lamp:#F0C677; --lamp-d:#B98A3A;
-  --serif:'Song Myung','Nanum Myeongjo',serif; --sans:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;
+  --serif:'GyeonggiBatang','Nanum Myeongjo',serif; --sans:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;
   --w:1180px; --pad:clamp(20px,5vw,56px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -373,3 +373,77 @@ html{font-synthesis-weight:none}
 }
 
 .anthem p b{color:var(--lamp);font-weight:600}
+
+/* ── 5차 수정(2026-12-19) ── */
+@font-face{font-family:'GyeonggiBatang';src:url('../fonts/GyeonggiBatang-sub.woff2?v=2') format('woff2');font-weight:400 700;font-display:swap}
+html{font-synthesis-weight:none}
+.hero h1,.h2,.ch h3,.serve-a h3,.verse p{letter-spacing:-.02em}
+/* 강단 계보: 연도 대신 대수 */
+.lineage .ch-yr span{font-size:clamp(34px,3.6vw,46px)}
+.lineage .ch-yr small{display:block;margin-top:8px;font-size:14px}
+.lineage .ch-body>p+p{margin-top:12px}
+.ch-photo.portrait{max-width:240px;justify-self:start}
+.ch-photo.portrait img{aspect-ratio:auto;filter:none}
+.ch-photo.tall{max-width:300px}
+.ch-photo.tall img{aspect-ratio:auto;filter:grayscale(.2)}
+.ch .album{margin-top:18px;padding:14px 0 0;border-top:1px dashed rgba(240,198,119,.35);font-size:14.5px;color:#B8BCC4}
+.ch-photos .ch-photo img{max-width:100%}
+.src.light{font-size:12.5px;color:var(--mute-l);margin-top:28px;line-height:1.6}
+.pf.old{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,520px) 1fr;gap:22px;align-items:end;margin-bottom:6px}
+.pf.old img{aspect-ratio:auto;filter:grayscale(.15)}
+/* 찬양 기록 */
+.choir-line{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:8px 0 40px;border-top:1px solid rgba(255,255,255,.16)}
+.choir-line li{padding:22px 22px 0 0}
+.choir-line time{display:block;font-family:var(--serif);font-size:22px;color:var(--lamp);margin-bottom:8px}
+.choir-line p{font-size:14.5px;color:#C9CCD2;line-height:1.65}
+.choir-grid.two{grid-template-columns:1fr;max-width:760px}
+.choir-grid.two .gi.wide{grid-column:auto}
+.choir-grid.two .gi.wide .zoom{aspect-ratio:1456/636}
+/* 선 지도 */
+.linemap{margin:0;background:#FBF8F2;border:1px solid var(--line);padding:22px 22px 18px}
+.linemap img{width:100%;height:auto;display:block}
+.linemap figcaption{font-size:12.5px;color:var(--mute);margin-top:12px;line-height:1.55}
+.linemap figcaption b{display:block;font-family:var(--serif);font-size:18px;color:var(--text);margin-bottom:2px}
+/* 연대별 영상관 */
+.reel{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:8px}
+.reel .yt.tc{background:#141B26;border:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;justify-content:space-between;padding:18px 18px 20px}
+.reel .yt.tc.youth{background:#1B1620}
+.tc-y{font-family:var(--serif);font-size:clamp(30px,3vw,40px);color:var(--lamp);line-height:1}
+.tc-t{font-family:var(--serif);font-size:clamp(16px,1.5vw,19px);color:#ECEAE4;line-height:1.4;padding-right:52px}
+.reel .yt.on .tc-y,.reel .yt.on .tc-t{display:none}
+.reel p{font-size:12.5px;color:var(--mute-l);margin-top:12px;line-height:1.55}
+.reel p b{display:block;font-size:15px;color:#fff;font-weight:600;margin-bottom:2px}
+/* 예배당 순서 맞추기 */
+.ord{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
+.ord-c{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);position:relative;transition:border-color .2s,transform .2s}
+.ord-c:focus-visible{outline:2px solid var(--crimson);outline-offset:3px}
+.ord-c:hover{border-color:var(--ink)}
+.ord-c img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;filter:grayscale(.3)}
+.ord-room{aspect-ratio:1/1;background:var(--night);display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:12px;padding:22%}
+.ord-room i{width:9px;height:9px;border-radius:50%;background:var(--lamp);box-shadow:0 0 10px rgba(240,198,119,.6)}
+.ord-k{font-family:var(--serif);font-size:18px;padding:14px 14px 4px;color:var(--text)}
+.ord-y{font-size:13px;color:var(--mute);padding:0 14px 14px;visibility:hidden}
+.ord-c.done{border-color:var(--crimson);cursor:default}
+.ord-c.done .ord-y{visibility:visible;color:var(--crimson)}
+.ord-c.done::before{content:attr(data-n);position:absolute;top:10px;left:10px;width:30px;height:30px;border-radius:50%;background:var(--crimson);color:#fff;font-size:15px;display:flex;align-items:center;justify-content:center;z-index:1}
+.ord-c.no{animation:ordno .35s}
+@keyframes ordno{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.ord-msg{margin-top:22px;font-family:var(--serif);font-size:20px;color:var(--ink)}
+.ord-reset{all:unset;cursor:pointer;margin-top:10px;font-size:13px;color:var(--mute);border-bottom:1px solid var(--line)}
+/* 판권 */
+.colo .f-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 40px;margin-top:22px}
+.colo dt{font-size:12px;letter-spacing:.1em;color:var(--lamp);margin-bottom:4px}
+.colo dd{font-size:13px;color:#9EA3AC;line-height:1.75}
+@media (max-width:1100px){.choir-line,.reel,.ord{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:720px){
+  .pf.old{grid-template-columns:1fr}
+  .choir-line{grid-template-columns:1fr}.choir-line li{padding:18px 0 0}
+  .reel{grid-template-columns:1fr 1fr;gap:16px}
+  .ord{grid-template-columns:1fr 1fr;gap:12px}
+  .ord-k{font-size:16px}
+  .colo .f-grid{grid-template-columns:1fr}
+  .ch-photo.portrait{max-width:200px}.ch-photo.tall{max-width:260px}
+}
+.ch-photo img,.pf img,.ord-c img{height:auto}
+.ch-photo.portrait img{max-height:340px;width:auto;max-width:100%}
+@media (max-width:720px){.reel .yt.tc{padding:12px 12px 14px}.tc-t{font-size:15px;padding-right:0}.reel .yt .play{width:36px;height:36px;right:10px;bottom:10px}.reel .yt .play::after{margin:-6px 0 0 -3px;border-left-width:10px;border-top-width:6px;border-bottom-width:6px}}

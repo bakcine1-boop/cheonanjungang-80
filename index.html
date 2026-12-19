@@ -19,11 +19,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://cheonanjungang.churchhistory.kr/img/og_share.jpg">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Song+Myung&family=Nanum+Myeongjo:wght@400;700&display=swap">
-<link rel="stylesheet" href="css/cheonan.css?v=5">
+<link rel="preload" as="font" type="font/woff2" href="fonts/GyeonggiBatang-sub.woff2?v=2" crossorigin>
+<link rel="stylesheet" href="css/cheonan.css?v=10">
 <link rel="preload" as="image" href="img/hero.webp?v=2">
 </head>
 <body>
@@ -43,7 +41,8 @@
         <li><a href="#choir">찬양</a></li>
         <li><a href="#serve">나누는 교회</a></li>
         <li><a href="#y2026">2026</a></li>
-        <li><a href="#media">영상</a></li>
+        <li><a href="#media">영상관</a></li>
+        <li><a href="#order">자리 찾기</a></li>
         <li><a href="#next">2028</a></li>
       </ul>
     </nav>
@@ -60,7 +59,8 @@
     <li><a href="#choir">찬양의 자리</a></li>
     <li><a href="#serve">나누는 교회</a></li>
     <li><a href="#y2026">2026년의 한 해</a></li>
-    <li><a href="#media">영상</a></li>
+    <li><a href="#media">연대별 영상관</a></li>
+    <li><a href="#order">예배당 순서 맞추기</a></li>
     <li><a href="#next">2028. 4.</a></li>
   </ol>
   <p>대한예수교장로회(통합) 천안중앙교회 · 천안시 서북구 부대동 · 시안</p>
@@ -77,12 +77,12 @@
     <p class="hero-lead rv d2">1948년 4월, 열한 명의 성도가 한 가정에 모여 설립예배를 드렸습니다. 그 예배가 오늘 천안 부대동의 교회가 되었습니다.</p>
     <div class="lamps rv d3" aria-label="1948년 설립예배에 모인 열한 명을 뜻하는 열한 개의 불빛">
       <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
-      <em>1948. 4. 설립예배 · 11명</em>
+      <em>1948. 4. 8. 설립예배 · 11명</em>
     </div>
     <dl class="hero-meta rv d4">
-      <div><dt>창립</dt><dd>1948. 4.</dd></div>
-      <div><dt>80주년</dt><dd>2028. 4.</dd></div>
-      <div><dt>남은 날</dt><dd><b id="dday">500</b>일<small id="ddayLbl">2028년 4월 첫 주일 기준(가정)</small></dd></div>
+      <div><dt>창립</dt><dd>1948. 4. 8.</dd></div>
+      <div><dt>80주년</dt><dd>2028. 4. 8.</dd></div>
+      <div><dt>남은 날</dt><dd><b id="dday">476</b>일<small id="ddayLbl">교회 연혁의 창립일 1948. 4. 8. 기준</small></dd></div>
     </dl>
   </div>
   <p class="hero-cap">사진 · 천안중앙교회 홈페이지 교회소개</p>
@@ -111,44 +111,49 @@
   <div class="wrap">
     <p class="kicker rv">80년의 이야기</p>
     <h2 class="h2 rv d1">교회 연혁이 남긴 문장들</h2>
-    <p class="lead rv d2">교회 홈페이지 연혁은 80년을 다섯 목회자의 시기로 나눕니다. 각 시기의 제목은 교회가 직접 붙인 문장입니다.</p>
+    <p class="lead rv d2">교회 홈페이지 연혁은 80년을 다섯 목회자의 시기로 나누고, 시기마다 짧은 제목을 붙였습니다. 아래 굵은 따옴표 문장이 그 제목이고, 본문은 연혁 상세 기록에서 옮겼습니다.</p>
   </div>
-  <ol class="chapters">
+  <ol class="chapters lineage">
     <li class="ch rv">
-      <div class="ch-yr"><span>1948</span><small>–1959</small></div>
+      <div class="ch-yr"><span>1·2대</span><small>1948–1960</small></div>
       <div class="ch-body">
-        <p class="ch-no">제1장 · 1대 정기환 목사, 2대 강우근 목사</p>
+        <p class="ch-no">정기환·강우근 목사 시기 · 연혁 제목</p>
         <h3>“천안에도 중앙에 주의 몸을 세우다”</h3>
-        <p>1948년 4월, 열한 명의 성도가 한 가정에 모여 설립예배를 드렸습니다. 초대 정기환 목사가 부임해 교회를 건축하며 기초를 다지던 중 6·25 전쟁으로 교회가 파괴되었고, 교회는 예배당을 전면 개축하는 격변기를 지났습니다.</p>
+        <p>1948년 4월 8일, 우정준·김용국·김정국·김용희·주순덕 등 열한 명이 천안읍 오룡동 1가 김용국 씨 댁에서 장로교회 설립을 결의하고 첫 예배를 드렸습니다. 한 달 뒤 역 앞 대흥동 점포 2층 두 칸을 월세 3,000원에 빌려 옮겼고, 1950년 3월 오룡동 1가 18번지의 50평 남짓한 집을 사서 예배당으로 썼습니다.</p>
+        <p>그해 9월 전쟁으로 무너진 예배당은 12월 15일 다시 지어졌습니다. 1953년 8월 정기환 목사가 초대 위임목사로, 1959년 8월 강우근 목사가 2대 위임목사로 부임했습니다.</p>
+        <div class="facts"><span><b>1948. 4. 8.</b>오룡동 1가 설립예배</span><span><b>1950. 12. 15.</b>무너진 예배당 개축</span><span><b>1952. 12.</b>첫 장로 장립</span></div>
       </div>
-      <div class="ch-fig eleven" aria-hidden="true"><b>11</b><span>한 가정, 열한 명</span></div>
+      <figure class="ch-photo portrait"><img src="img/o1959_kang.webp" width="531" height="733" alt="2대 위임목사 강우근 목사의 흑백 초상" loading="lazy"><figcaption>1959년 8월 부임한 2대 위임목사 강우근 · 교회 홈페이지 연혁 첨부 사진</figcaption></figure>
     </li>
     <li class="ch rv">
-      <div class="ch-yr"><span>1960</span><small>–1986</small></div>
+      <div class="ch-yr"><span>3대</span><small>1960–1987</small></div>
       <div class="ch-body">
-        <p class="ch-no">제2장 · 3대 이상구 목사</p>
+        <p class="ch-no">이상구 목사 시기 · 연혁 제목</p>
         <h3>“이상구 목사와 안정을 이루다”</h3>
-        <p>1960년 이상구 목사가 부임하면서 교회는 안정을 찾고 부흥의 계기를 마련했습니다. 연혁은 1980년대를 “본이 되는 교회로 나아가다”라는 문장으로 엽니다.</p>
+        <p>1960년 6월 이상구 목사가 3대 위임목사로 왔습니다. 군산남부교회 연혁에는 그가 1955년 그 교회의 첫 장로로 세워졌고, 1960년 천안중앙교회 담임으로 옮겼다고 적혀 있습니다. 1987년 5월 3일 소천할 때까지 27년 가까이 한 강단을 지켰습니다.</p>
+        <p>1964년 9월 시작한 2층 127평 교회당이 1965년 6월 27일 준공되었고(공사비 260만 원), 1970년 6월 헌당했습니다. 1978년 교육관을 봉헌한 그해 12월, 1950년부터 쓰던 옛 예배당을 헐어 그 자재를 천안제일교회와 호산교회 건축에 보냈습니다. 1980년 12월 21일 ‘1,000명 돌파 기념예배’를 드렸고, 1981년 용곡교회와 1983년 두정교회를 개척했으며, 1985년 수양관을 준공했습니다.</p>
+        <div class="facts"><span><b>1965. 6. 27.</b>2층 교회당 준공</span><span><b>1978. 12. 4.</b>옛 예배당 자재를 이웃 교회에</span><span><b>1980. 12. 21.</b>1,000명 돌파 예배</span><span><b>1985. 7. 14.</b>수양관 준공</span></div>
+        <p class="album">교회 홈페이지 연혁 게시판에는 이 시기 사진 마흔한 장이 올라 있고, 파일 이름마다 배영호·박미선·전종복·홍성복 같은 사진을 내놓은 성도의 이름이 남아 있습니다. 다큐멘터리는 이 이름들을 찾아가는 데서 시작할 수 있습니다.</p>
       </div>
-      <div class="ch-fig rule" aria-hidden="true"><b>1960</b><span>안정과 부흥의 계기</span></div>
+      <figure class="ch-photo tall"><img src="img/o_oldchurch.webp" width="800" height="1066" alt="비계를 두른 흰 벽 첨탑 교회당의 흑백 사진" loading="lazy"><figcaption>옛 성전 · 교회 홈페이지 연혁 첨부 사진(파일명 ‘1964~1989 옛성전’)</figcaption></figure>
     </li>
     <li class="ch rv">
-      <div class="ch-yr"><span>1987</span><small>–2013</small></div>
+      <div class="ch-yr"><span>4대</span><small>1987–2013</small></div>
       <div class="ch-body">
-        <p class="ch-no">제3장 · 4대 이순 목사</p>
+        <p class="ch-no">이순 목사 시기 · 연혁 제목</p>
         <h3>“반세기의 전통을 이어가다”, “부흥에 부흥을”</h3>
-        <p>1987년 이순 목사가 부임했습니다. 교회 소개는 이 시기를 질적·양적 부흥으로 “본이 되는 교회, 좋은 교회”로 발돋움한 때로 적습니다. 2000년 7월 본당을 새로 단장해 입당했고, 2006년 7월 부대동에 새 성전을 착공해 2009년 3월 준공했습니다.</p>
-        <div class="facts"><span><b>1989</b>담임목사 위임식</span><span><b>2000. 7. 23.</b>본당 리뉴얼 입당</span><span><b>2009. 3. 6.</b>부대동 성전 준공</span></div>
+        <p>1987년 4월 8일 창립 39주년에 새 본당 기공예배를 드렸고, 그해 11월 이순 목사가 4대 위임목사로 부임했습니다. 1989년 1월 22일 새 본당에서 첫 예배를 드렸고 11월 헌당했습니다. 1988년 1월에는 페루선교회 회원교회가 되었습니다. 지금 교회는 페루를 20여 년 이어 온 집중 선교지로 소개합니다. 2006년 7월 부대동에 새 성전을 착공해 2009년 3월 준공했습니다.</p>
+        <div class="facts"><span><b>1987. 4. 8.</b>새 본당 기공</span><span><b>1989. 1. 22.</b>새 본당 첫 예배</span><span><b>2009. 3. 6.</b>부대동 성전 준공</span></div>
       </div>
       <div class="ch-photos">
-        <figure class="ch-photo"><img src="img/leesoon.webp" width="1147" height="860" alt="강단 종 옆에서 설교하는 이순 목사" loading="lazy"><figcaption>이순 목사, 2013년 원로목사 추대 무렵 · CTS 중부방송 제작 은퇴기념영상(2013. 11. 24. 추대예식, 유튜브 투데이N 2013. 11. 25. 게시) 장면</figcaption></figure>
-        <figure class="ch-photo"><img src="img/s1989.webp" alt="1989년 담임목사 위임식 강단에 앉은 두 목회자" loading="lazy"><figcaption>1989년 담임목사 위임식 · 교회 홈페이지 교회소개 사진(파일명 기준)</figcaption></figure>
+        <figure class="ch-photo"><img src="img/leesoon.webp" width="1147" height="860" alt="강단 종 옆에서 설교하는 이순 목사" loading="lazy"><figcaption>이순 목사, 2013년 원로목사 추대 무렵 · CTS 중부방송 제작 은퇴기념영상 장면</figcaption></figure>
+        <figure class="ch-photo"><img src="img/o1988_sign.webp" width="1100" height="743" alt="천안중앙교회 신축공사 현장 가림막과 옛 교회 간판" loading="lazy"><figcaption>1988. 3. 새 본당 2층 기초공사 무렵 · 교회 홈페이지 연혁 첨부 사진</figcaption></figure>
       </div>
     </li>
     <li class="ch rv">
-      <div class="ch-yr"><span>2013</span><small>–</small></div>
+      <div class="ch-yr"><span>5대</span><small>2013–</small></div>
       <div class="ch-body">
-        <p class="ch-no">제4장 · 5대 신문수 목사</p>
+        <p class="ch-no">신문수 목사 시기 · 연혁 제목</p>
         <h3>“좋은 교회 더 좋은 교회”</h3>
         <p>2013년 10월 신문수 목사가 이순 목사의 후임으로 부임했고, 2014년 11월 위임식을 가졌습니다. 교회는 “좋은 교회, 더 좋은 교회, 세상의 희망이 되는 교회”를 내걸고 지역사회 봉사를 이어 가고 있습니다.</p>
         <div class="facts"><span><b>2013. 10. 27.</b>부임</span><span><b>2014. 11. 9.</b>위임식</span></div>
@@ -156,6 +161,7 @@
       <figure class="ch-photo small"><img src="img/pastor.webp" alt="신문수 위임목사" loading="lazy"><figcaption>신문수 위임목사 · 교회 홈페이지 목회철학</figcaption></figure>
     </li>
   </ol>
+  <p class="wrap src light">출처 · 천안중앙교회 홈페이지 교회연혁 상세(1948~1959, 1960~1979, 1980~1989), 군산남부교회 홈페이지 교회 연혁. 연혁 상세에는 1948년 7월 충남노회가 보낸 인광식 목사가 첫 전도목사로 적혀 있어, ‘초대 목사’ 표기는 교회와 맞춰 확정합니다.</p>
 </section>
 
 <!-- PLACE -->
@@ -163,8 +169,9 @@
   <div class="wrap">
     <p class="kicker rv">예배당의 자리</p>
     <h2 class="h2 rv d1">무너진 예배당에서<br>부대동의 첨탑까지</h2>
-    <p class="lead rv d2">전쟁으로 무너진 예배당을 다시 세운 교회는 2000년 본당을 새로 단장했고, 2009년 서북구 부대동에 지금의 성전을 지었습니다.</p>
+    <p class="lead rv d2">오룡동 1가의 집에서 시작한 예배당은 1965년 2층 교회당, 1989년 새 본당을 거쳐 2009년 서북구 부대동의 지금 성전에 이르렀습니다.</p>
     <div class="place-grid">
+      <figure class="pf old rv"><img src="img/o1987_back.webp" width="1100" height="690" alt="1987년 헐리기 전 옛 본당의 뒷모습과 첨탑" loading="lazy"><figcaption><b>1987.</b> 헐리기 전 옛 본당 뒷모습 · 교회 홈페이지 교회소개 사진(파일명 기준)</figcaption></figure>
       <figure class="pf tall rv"><img src="img/s2000.webp" alt="2000년 7월 리뉴얼 입당 무렵의 옛 본당 외관" loading="lazy"><figcaption><b>2000. 7. 23.</b> 본당 리뉴얼 입당 · 교회 홈페이지 사진(파일명 기준)</figcaption></figure>
       <figure class="pf wide rv d1"><img src="img/tower.webp" alt="해 질 녘 부대동 천안중앙교회 본관과 높은 첨탑" loading="lazy"><figcaption><b>2009. 3.</b> 부대동 성전 준공 · 교회 홈페이지 사진</figcaption></figure>
       <div class="pnums rv d2">
@@ -200,7 +207,7 @@
 <figure class="gi  rv"><button type="button" class="zoom" aria-label="조경 정원과 농구장 옆의 수양관 별관 크게 보기"><img src="img/g/r_house.webp" alt="조경 정원과 농구장 옆의 수양관 별관" loading="lazy"></button><figcaption>별관과 농구장</figcaption></figure>
 <figure class="gi  rv"><button type="button" class="zoom" aria-label="숲 가장자리의 넓은 마당 크게 보기"><img src="img/g/r_path.webp" alt="숲 가장자리의 넓은 마당" loading="lazy"></button><figcaption>숲 가장자리 마당</figcaption></figure>
   </div>
-  <p class="wrap src light">사진 · 천안중앙교회 홈페이지 수양관 안내(수양관 전경·시설). 수양관의 위치와 건립 연도는 교회 자료로 확인한 뒤 적겠습니다.</p>
+  <p class="wrap src light">사진 · 천안중앙교회 홈페이지 수양관 안내(수양관 전경·시설). 교회 연혁에는 1985년 7월 14일 수양관 준공이 적혀 있습니다. 사진 속 건물이 그때의 건물인지는 교회와 확인합니다.</p>
 </section>
 
 <!-- PEOPLE -->
@@ -209,9 +216,9 @@
     <p class="kicker rv">다섯 목회자</p>
     <h2 class="h2 rv d1">80년, 다섯 사람의 강단</h2>
     <ol class="pastors">
-      <li class="rv"><span class="no">1대</span><b>정기환 목사</b><em>1948–1959 사이</em><p>초대 목회자. 교회를 건축하며 기초를 다지던 중 6·25 전쟁을 겪었습니다.</p></li>
-      <li class="rv d1"><span class="no">2대</span><b>강우근 목사</b><em>1948–1959 사이</em><p>연혁의 첫 시기에 함께 이름이 올라 있습니다. 재임 기간은 교회 확인이 필요합니다.</p></li>
-      <li class="rv d2"><span class="no">3대</span><b>이상구 목사</b><em>1960 부임</em><p>교회가 “안정을 이루다”라고 적은 시기를 이끌었습니다.</p></li>
+      <li class="rv"><span class="no">1대</span><b>정기환 목사</b><em>1953. 8.–1957. 7.</em><p>초대 위임목사. 교회 소개는 그가 교회를 건축하며 기초를 다지던 때를 전쟁 뒤의 격변기로 적습니다.</p></li>
+      <li class="rv d1"><span class="no">2대</span><b>강우근 목사</b><em>1959. 8.–1960. 5.</em><p>2대 위임목사. 연혁에 남은 재임은 아홉 달 남짓이며, 연혁 사진에는 1957년 위임식 사진도 있어 연도는 교회와 맞춰 봅니다.</p></li>
+      <li class="rv d2"><span class="no">3대</span><b>이상구 목사</b><em>1960. 6.–1987. 5.</em><p>1961년 위임, 1987년 5월 소천까지 27년 가까이 시무했습니다. 2층 교회당과 교육관, 수양관이 이때 섰습니다.</p></li>
       <li class="rv d3"><span class="no">4대</span><b>이순 목사</b><em>1987–2013 · 원로목사</em><p>부대동 성전 건축을 이끌었습니다. CTS 중부방송 이사장을 지냈고, 2013년 11월 원로목사 추대 때 CTS 중부방송이 은퇴기념영상을 만들었습니다. 2022년 5월 별세했습니다(CTS뉴스 2022. 5. 19. 발인예배 보도).</p></li>
       <li class="rv d4 now"><span class="no">5대</span><b>신문수 목사</b><em>2013 부임 · 2014 위임</em><p>“좋은 교회 더 좋은 교회”를 표어로 지역 섬김을 넓혀 가고 있습니다.</p></li>
     </ol>
@@ -224,7 +231,7 @@
         <li><b>다른 표기</b>2022년 한 보도 영상 설명란에 ‘예장합동’이라는 문구가 있으나 위 두 1차 자료와 맞지 않아 쓰지 않았습니다.</li>
       </ul>
     </aside>
-    <p class="note rv">대수와 연도는 교회 홈페이지 연혁·교회소개, 한국기독공보(2014), 장신대 동문회 소식(2013), 연합뉴스(2016)를 대조했습니다. 1·2대 재임 기간은 교회 자료로 확정합니다.</p>
+    <p class="note rv">대수와 연도는 교회 홈페이지 연혁 상세·교회소개, 한국기독공보(2014), 장신대 동문회 소식(2013), 연합뉴스(2016)를 대조했습니다. 연혁 상세에는 위임목사 사이의 임시목사(차종식·공형락·김형우)도 적혀 있어, 대수 표기는 교회와 확정합니다.</p>
   </div>
 </section>
 
@@ -233,18 +240,16 @@
 <section id="choir" class="sec night choir" aria-label="찬양의 자리">
   <div class="wrap">
     <p class="kicker rv">찬양의 자리</p>
-    <h2 class="h2 rv d1">강단 앞, 찬양대석의 얼굴들</h2>
-    <p class="lead rv d2">교회 홈페이지 찬양 소개에 실린 2024~2025년 단체 사진입니다. 주일 예배마다 찬양대가 바뀌어 섭니다. 사진을 누르면 크게 볼 수 있습니다.</p>
-    <div class="choir-grid">
-<figure class="gi wide rv"><button type="button" class="zoom" aria-label="흰 가운에 파란 띠를 두른 시온찬양대 단체 사진 크게 보기"><img src="img/g/c_sion.webp" alt="흰 가운에 파란 띠를 두른 시온찬양대 단체 사진" loading="lazy"></button><figcaption><b>시온찬양대</b>2025</figcaption></figure>
-<figure class="gi  rv"><button type="button" class="zoom" aria-label="현악 연주자와 함께 선 할렐루야찬양대 크게 보기"><img src="img/g/c_hallelujah.webp" alt="현악 연주자와 함께 선 할렐루야찬양대" loading="lazy"></button><figcaption><b>할렐루야찬양대</b>2025</figcaption></figure>
-<figure class="gi  rv"><button type="button" class="zoom" aria-label="첼로 연주자들과 함께한 호산나찬양대 크게 보기"><img src="img/g/c_hosanna.webp" alt="첼로 연주자들과 함께한 호산나찬양대" loading="lazy"></button><figcaption><b>호산나찬양대</b>2025</figcaption></figure>
-<figure class="gi wide rv"><button type="button" class="zoom" aria-label="붉은 띠 가운을 입은 가브리엘찬양대 크게 보기"><img src="img/g/c_gabriel.webp" alt="붉은 띠 가운을 입은 가브리엘찬양대" loading="lazy"></button><figcaption><b>가브리엘찬양대</b>2024</figcaption></figure>
-<figure class="gi  rv"><button type="button" class="zoom" aria-label="흰 가운의 여성찬양대와 반주자 크게 보기"><img src="img/g/c_women.webp" alt="흰 가운의 여성찬양대와 반주자" loading="lazy"></button><figcaption><b>여성찬양대</b>2025</figcaption></figure>
-<figure class="gi  rv"><button type="button" class="zoom" aria-label="성탄 장식 앞에 선 유스콰이어 단원들 크게 보기"><img src="img/g/c_youth.webp" alt="성탄 장식 앞에 선 유스콰이어 단원들" loading="lazy"></button><figcaption><b>유스콰이어</b>2024</figcaption></figure>
-<figure class="gi  rv"><button type="button" class="zoom" aria-label="바이올린과 첼로를 든 합주 단원들 크게 보기"><img src="img/g/c_strings.webp" alt="바이올린과 첼로를 든 합주 단원들" loading="lazy"></button><figcaption><b>살롬 합주단</b>2025</figcaption></figure>
-<figure class="gi wide rv"><button type="button" class="zoom" aria-label="검은 드레스의 글로리아 중창단 크게 보기"><img src="img/g/c_ens1.webp" alt="검은 드레스의 글로리아 중창단" loading="lazy"></button><figcaption><b>글로리아 중창단</b>2024</figcaption></figure>
-<figure class="gi  rv"><button type="button" class="zoom" aria-label="정장을 입은 남성 중창단 여섯 명 크게 보기"><img src="img/g/c_ens2.webp" alt="정장을 입은 남성 중창단 여섯 명" loading="lazy"></button><figcaption><b>남성 중창단</b>2024</figcaption></figure>
+    <h2 class="h2 rv d1">중·고등부 성가대에서<br>주일의 찬양대석까지</h2>
+    <p class="lead rv d2">교회 연혁에는 찬양대가 생겨난 날짜가 하나씩 적혀 있습니다. 오늘 주일마다 바뀌어 서는 찬양대와 합주단은 그 기록의 끝에 있습니다.</p>
+    <ol class="choir-line">
+      <li class="rv"><time>1978. 4. 9.</time><p>창립 30주년 기념예배 날, 중·고등부 성가대를 조직했습니다. 오늘 할렐루야찬양대의 전신입니다.</p></li>
+      <li class="rv d1"><time>1980. 12.</time><p>고등부가 첫 ‘영감의 합창’을 열었습니다(연혁 첨부 사진 이름).</p></li>
+      <li class="rv d2"><time>1988. 5. 4.</time><p>여전도회 성가대를 조직했습니다.</p></li>
+      <li class="rv d3"><time>2024–2025</time><p>시온·할렐루야·호산나·가브리엘·여성찬양대, 유스콰이어, 글로리아·남성 중창단, 살롬 합주단(교회 홈페이지 찬양 소개).</p></li>
+    </ol>
+    <div class="choir-grid two">
+<figure class="gi wide rv"><button type="button" class="zoom" aria-label="붉은 띠 가운을 입은 가브리엘찬양대 크게 보기"><img src="img/g/c_gabriel.webp" alt="본당 찬양대석에 선 가브리엘찬양대를 멀리서 본 모습" loading="lazy"></button><figcaption><b>가브리엘찬양대</b>2024 · 교회 홈페이지 찬양 소개</figcaption></figure>
     </div>
     <div class="anthem rv">
       <figure class="gi"><button type="button" class="zoom" aria-label="천안중앙교회 교회가 악보 크게 보기"><img src="img/g/anthem.webp" alt="천안중앙교회 교회가 악보" loading="lazy"></button></figure>
@@ -255,7 +260,7 @@
         <p class="src light">악보 · 교회 홈페이지. 작사자가 4대 이순 목사와 같은 분인지, 제정 연도는 교회 확인 후 표기합니다.</p>
       </div>
     </div>
-    <p class="src light">사진 · 천안중앙교회 홈페이지 찬양대·중창단·합주단 소개(파일명의 연도 기준). 공개 전에 교회의 사용 허락을 받습니다.</p>
+    <p class="src light">기록 · 천안중앙교회 홈페이지 교회연혁 상세(1960~1979, 1980~1989). 사진 · 교회 홈페이지 찬양 소개(파일명의 연도 기준). 단원 얼굴이 크게 나온 단체 사진은 이 페이지에 쓰지 않았습니다.</p>
   </div>
 </section>
 
@@ -291,7 +296,7 @@
       <li class="rv d3"><b>50<small>상자</small></b><span>2026년 성탄을 앞두고 천안시 직산읍에 기탁한 생필품 선물 상자(뉴스파이어 2026. 12. 18.).</span></li>
     </ul>
     <div class="serve-c">
-      <figure class="gi map rv"><button type="button" class="zoom" aria-label="천안중앙교회 선교현황 지도 크게 보기"><img src="img/g/mission_map.webp" alt="천안중앙교회가 선교사를 보낸 나라를 표시한 세계 지도" loading="lazy"></button><figcaption><b>선교현황 지도</b>교회 홈페이지 해외선교</figcaption></figure>
+      <figure class="linemap rv"><img src="img/mission_line.svg?v=2" width="1000" height="470" alt="페루, 온두라스, 탄자니아, 러시아, 몽골, 미얀마, 베트남, 캄보디아 여덟 나라를 붉은 선으로 표시한 세계 선 지도" loading="lazy"><figcaption><b>여덟 나라</b>교회 홈페이지 ‘선교현황’ 지도에 표시된 나라를 선 지도로 옮겼습니다. 1988. 1. 페루선교회 회원교회(교회 연혁). 지도 바탕 · Natural Earth</figcaption></figure>
       <div class="nextgen">
         <p class="tag">다음 세대</p>
         <figure class="gi rv d1"><button type="button" class="zoom" aria-label="아기학교 크게 보기"><img src="img/g/e_baby.webp" alt="아기학교에서 부모와 아이들이 함께 율동하는 모습" loading="lazy"></button><figcaption><b>아기학교</b>교회 홈페이지 아기학교 소개</figcaption></figure>
@@ -319,14 +324,15 @@
 <!-- MEDIA -->
 <section id="media" class="sec night" aria-label="영상">
   <div class="wrap">
-    <p class="kicker rv">영상</p>
-    <h2 class="h2 rv d1">이번 주의 강단</h2>
-    <p class="lead rv d2">교회 유튜브 채널에는 주일예배·청년예배·수요기도회가 꾸준히 올라옵니다. 누르면 재생됩니다.</p>
-    <div class="vids">
-      <figure class="vid big rv"><div class="yt" role="button" tabindex="0" data-yt="lTYinmAkxqw" aria-label="2026년 12월 13일 주일예배 사람이 꽃보다 아름다워 재생"><img src="img/v_lTYinmAkxqw.webp" alt="주일예배 사람이 꽃보다 아름다워 영상 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></div><figcaption><b>사람이 꽃보다 아름다워</b>2026. 12. 13. 주일예배 · 요한복음 1:6–8</figcaption></figure>
-      <figure class="vid rv d1"><div class="yt" role="button" tabindex="0" data-yt="pK2BBNe2SnI" aria-label="2026년 12월 6일 주일예배 내 백성을 위로하라 재생"><img src="img/v_pK2BBNe2SnI.webp" alt="주일예배 내 백성을 위로하라 영상 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></div><figcaption><b>내 백성을 위로하라</b>2026. 12. 6. 주일예배 · 이사야 40:1–3</figcaption></figure>
-      <figure class="vid rv d2"><div class="yt" role="button" tabindex="0" data-yt="GW50Dq0rb6s" aria-label="2026년 12월 6일 유스콰이어 찬양 재생"><img src="img/v_GW50Dq0rb6s.webp" alt="유스콰이어 찬양 내 증인이 되리라 영상 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></div><figcaption><b>내 증인이 되리라</b>2026. 12. 6. 유스콰이어</figcaption></figure>
-    </div>
+    <p class="kicker rv">연대별 영상관</p>
+    <h2 class="h2 rv d1">2013, 2022, 2026<br>영상으로 남은 강단</h2>
+    <p class="lead rv d2">공개된 영상 가운데 교회의 세 시점을 골랐습니다. 누르면 그 자리에서 재생됩니다.</p>
+    <ol class="reel">
+      <li class="rv"><div class="yt tc" role="button" tabindex="0" data-yt="j31s0AGmF4o" aria-label="2013년 이순 목사 은퇴기념영상 재생"><span class="tc-y">2013</span><span class="tc-t">이순 목사<br>은퇴기념영상</span><span class="play" aria-hidden="true"></span></div><p><b>2013. 11. 원로목사 추대</b>CTS 중부방송 제작 · 8분 40초 · 투데이N 채널 2013. 11. 25. 게시</p></li>
+      <li class="rv d1"><div class="yt tc" role="button" tabindex="0" data-yt="zrxZOeyY9zE" aria-label="2022년 CTS뉴스 이순 원로목사 발인예배 보도 재생"><span class="tc-y">2022</span><span class="tc-t">이순 원로목사<br>발인예배</span><span class="play" aria-hidden="true"></span></div><p><b>2022. 5. 19. CTS뉴스</b>중부 지역 보도</p></li>
+      <li class="rv d2"><div class="yt tc" role="button" tabindex="0" data-yt="lTYinmAkxqw" aria-label="2026년 12월 13일 주일예배 사람이 꽃보다 아름다워 재생"><span class="tc-y">2026</span><span class="tc-t">사람이 꽃보다<br>아름다워</span><span class="play" aria-hidden="true"></span></div><p><b>2026. 12. 13. 주일예배</b>신문수 목사 · 요한복음 1:6–8 · 교회 채널</p></li>
+      <li class="rv d3"><div class="yt tc youth" role="button" tabindex="0" data-yt="GW50Dq0rb6s" aria-label="2026년 12월 6일 유스콰이어 찬양 내 증인이 되리라 재생"><span class="tc-y">2026</span><span class="tc-t">유스콰이어<br>내 증인이 되리라</span><span class="play" aria-hidden="true"></span></div><p><b>2026. 12. 6. 유스콰이어</b>1978년 중·고등부 성가대의 뒤를 잇는 다음 세대 · 교회 채널</p></li>
+    </ol>
     <div class="shorts-pitch rv">
       <div class="sp-num"><b>5.84<small>천</small></b><span>구독자</span></div>
       <div class="sp-num"><b>1.6<small>천</small></b><span>영상</span></div>
@@ -334,6 +340,23 @@
       <p>주일 설교는 매주 올라오지만, 휴대폰에서 먼저 만나는 짧은 말씀은 아직 없습니다. 80주년까지 매주 설교에서 1분 남짓을 뽑아 쇼츠로 잇는 일을 함께 제안드립니다.</p>
     </div>
     <p class="src light">채널 수치 · 2026. 12. 18. 교회 유튜브 채널 기준</p>
+  </div>
+</section>
+
+<!-- ORDER: 예배당 순서 맞추기 -->
+<section id="order" class="sec paper order" aria-label="예배당 순서 맞추기">
+  <div class="wrap">
+    <p class="kicker rv">주일학교와 함께</p>
+    <h2 class="h2 rv d1">예배당은 어디서<br>어디로 왔을까</h2>
+    <p class="lead rv d2">천안중앙교회가 예배드린 네 자리입니다. 가장 오래된 자리부터 차례로 눌러 보세요. 맞히면 연도가 나타납니다.</p>
+    <div class="ord" id="ord" role="group" aria-label="예배당 네 자리, 오래된 순서대로 누르기">
+      <button type="button" class="ord-c" data-n="3"><img src="img/o1989.webp" width="800" height="800" alt="벽돌 첨탑이 선 붉은 벽돌 본당" loading="lazy"><span class="ord-k">붉은 벽돌 본당</span><span class="ord-y">1989 · 새 본당 첫 예배</span></button>
+      <button type="button" class="ord-c" data-n="1"><span class="ord-room" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="ord-k">오룡동 1가, 한 가정의 방</span><span class="ord-y">1948 · 열한 명의 설립예배</span></button>
+      <button type="button" class="ord-c" data-n="4"><img src="img/tower.webp" alt="해 질 녘 높은 첨탑이 선 부대동 본관" loading="lazy"><span class="ord-k">부대동의 첨탑</span><span class="ord-y">2009 · 부대동 성전 준공</span></button>
+      <button type="button" class="ord-c" data-n="2"><img src="img/o_oldchurch.webp" width="800" height="1066" alt="비계를 두른 흰 벽 첨탑 교회당" loading="lazy"><span class="ord-k">흰 벽의 2층 교회당</span><span class="ord-y">1965 · 2층 교회당 준공</span></button>
+    </div>
+    <p class="ord-msg" id="ordMsg" aria-live="polite">첫 번째 자리를 골라 보세요.</p>
+    <button type="button" class="ord-reset" id="ordReset">처음부터 다시</button>
   </div>
 </section>
 
@@ -350,19 +373,22 @@
       <li class="rv d3"><time>2028. 4.</time><b>창립 80주년</b><p>기념예배 상영과 헌정 페이지 공개</p></li>
     </ol>
     <figure class="sketch rv"><img src="img/g/sketch.webp" alt="부대동 본관과 첨탑을 펜과 수채로 그린 삽화" loading="lazy"><figcaption>교회 홈페이지 환영 인사에 실린 부대동 성전 삽화</figcaption></figure>
-    <div class="dday-big rv" aria-live="polite"><span>창립 80주년까지</span><b id="dday2">500</b><em>일</em><small>2028년 4월 첫 주일(4월 2일) 가정 · 기념일은 교회와 확정</small></div>
+    <div class="dday-big rv" aria-live="polite"><span>창립 80주년까지</span><b id="dday2">476</b><em>일</em><small>창립일 1948. 4. 8.(교회 연혁) 기준 · 기념예배 날짜는 교회와 확정</small></div>
   </div>
 </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap">
-    <p class="f-title">천안중앙교회 창립 80주년 헌정 페이지 <span>시안</span></p>
-    <p>대한예수교장로회(통합) 천안아산노회 천안중앙교회(교회 홈페이지·총회 교회 주소록 확인) · 충남 천안시 서북구 부대중앙길 27</p>
-    <p class="f-src">자료: 천안중앙교회 홈페이지(교회소개·연혁·목회철학·교회시설안내·공지), 교회 유튜브 채널, 한국기독공보(2014. 10. 28., 2026. 6. 29., 2026. 7. 15.), 장로회신학대학교 동문회 소식(2013. 10. 7.), 연합뉴스(2016. 12. 27.), 국민일보(2023. 6. 25.), 새문안교회 소식지(2009), 뉴스파이어(2026. 12. 18.). 사진은 교회 홈페이지·유튜브 공개 자료이며, 공개 전에 교회의 사용 허락을 받습니다.</p>
-    <p class="f-cts">제작 제안 · CTS 콘텐츠지원국 · 이 페이지는 교회 검토용 시안이며 검색에 노출되지 않습니다.</p>
+  <div class="wrap colo">
+    <p class="f-title">천안중앙교회 창립 80주년 헌정 페이지 · 교회 검토본</p>
+    <dl class="f-grid">
+      <div><dt>교회</dt><dd>대한예수교장로회(통합) 천안아산노회 천안중앙교회 · 충남 천안시 서북구 부대중앙길 27 (교회 홈페이지·총회 교회 주소록 확인)</dd></div>
+      <div><dt>기록</dt><dd>교회 홈페이지 교회소개·교회연혁 상세·목회철학·교회시설안내·찬양 소개·공지, 군산남부교회 연혁, 한국기독공보(2014. 10. 28., 2026. 6. 29., 2026. 7. 15.), 장신대 동문회 소식(2013. 10. 7.), 연합뉴스(2016. 12. 27.), 국민일보(2023. 6. 25.), 새문안교회 소식지(2009), 뉴스파이어(2026. 12. 18.)</dd></div>
+      <div><dt>사진·영상</dt><dd>교회 홈페이지와 연혁 게시판 첨부 사진, 교회 유튜브, CTS 중부방송·CTS뉴스 공개 영상. 공개 전에 교회의 사용 허락을 받습니다.</dd></div>
+      <div><dt>만든 곳</dt><dd>CTS 콘텐츠지원국 · 2026. 12. · 검색 비노출</dd></div>
+    </dl>
   </div>
 </footer>
-<script src="js/main.js?v=2"></script>
+<script src="js/main.js?v=7"></script>
 </body>
 </html>

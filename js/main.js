@@ -65,9 +65,11 @@
     b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
   });
 
-  /* 80주년까지 남은 날: 2028년 4월 첫 주일(4. 2.) 가정, KST */
-  const target = new Date('2028-04-02T00:00:00+09:00').getTime();
-  const days = Math.ceil((target - Date.now()) / 86400000);
+  /* 80주년까지 남은 날: 교회 연혁 창립일 1948. 4. 8. 기준, KST 자정 */
+  const target = Date.UTC(2028, 3, 8) - 9 * 3600000;
+  const kst = new Date(Date.now() + 9 * 3600000);
+  const todayK = Date.UTC(kst.getUTCFullYear(), kst.getUTCMonth(), kst.getUTCDate()) - 9 * 3600000;
+  const days = Math.round((target - todayK) / 86400000);
   ['#dday', '#dday2'].forEach(id => { const el = $(id); if (el) el.textContent = days > 0 ? days.toLocaleString('ko-KR') : '80'; });
 })();
 
@@ -90,4 +92,24 @@
   };
   btns.forEach((b, i) => b.addEventListener('click', () => open(i)));
   addEventListener('keydown', e => { if (!lb) return; if (e.key === 'Escape') close(); if (e.key === 'ArrowRight') show(idx + 1); if (e.key === 'ArrowLeft') show(idx - 1); });
+})();
+
+/* 예배당 순서 맞추기 */
+(() => {
+  const box = document.getElementById('ord'); if (!box) return;
+  const msg = document.getElementById('ordMsg'), reset = document.getElementById('ordReset');
+  const cards = [...box.querySelectorAll('.ord-c')];
+  const ord = ['첫 번째', '두 번째', '세 번째', '마지막'];
+  let next = 1;
+  cards.forEach(c => c.addEventListener('click', () => {
+    if (c.classList.contains('done')) return;
+    if (+c.dataset.n === next) {
+      c.classList.add('done'); c.setAttribute('aria-pressed', 'true'); next++;
+      msg.textContent = next > 4 ? '오룡동 1가의 방에서 부대동의 첨탑까지, 61년이 걸렸습니다.' : `맞았습니다. 이제 ${ord[next - 1]} 자리를 골라 보세요.`;
+    } else {
+      c.classList.remove('no'); void c.offsetWidth; c.classList.add('no');
+      msg.textContent = '아직 아닙니다. 더 오래된 자리가 남아 있습니다.';
+    }
+  }));
+  reset.addEventListener('click', () => { next = 1; cards.forEach(c => { c.classList.remove('done', 'no'); c.removeAttribute('aria-pressed'); }); msg.textContent = '첫 번째 자리를 골라 보세요.'; });
 })();
